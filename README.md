@@ -1,2 +1,2 @@
-# community-waste-data-tracker
+# community
 a beginner friendly javascript application for recording categorizing and analyzing community waste collection data
